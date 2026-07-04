@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Invitation</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+  <button id="startBtn" onclick="startPage()">Click Here</button>
+
+  <div id="page2" style="display:none;">
+
+    <div class="envelope" id="envelope">
+      <div class="top"></div>
+
+      <div class="letter" id="letter">
+        <h1>🎂 Penny's Birthday 🎂</h1>
+
+        <p id="typing"></p>
+
+        <hr>
+
+        <div class="details">
+          <p>📅 <strong>Date:</strong>17 Aug 2026</p>
+          <p>🕒 <strong>Time:</strong> 11:00AM</p>
+          <p>📍 <strong>Venue:</strong>Suitable Restaurant</p>
+          
+        </div>
+
+        <hr>
+
+        <p class="message">
+            Hey! My birthday is coming up on 17 Aug 2026 at 11:00AM, and I’d love to invite you to celebrate with me. It would mean a lot if you could come and join the fun. Let’s eat, laugh, and make some unforgettable memories together. Please let me know if you can make it. Hope to see you there! 🎉🎂
+        </p>
+
+        <h2>💖 See You There! 💖</h2>
+      </div>
+    </div>
+
+    <button id="openBtn" onclick="openLetter()">Open</button>
+
+  </div>
+
+</div>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
